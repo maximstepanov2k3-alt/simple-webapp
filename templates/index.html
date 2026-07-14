@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Учебное веб-приложение</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: #1e293b;
+            padding: 2.5rem 3rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+        h1 { margin-bottom: 0.5rem; }
+        .meta { color: #94a3b8; margin-top: 1.5rem; font-size: 0.9rem; }
+        .badge {
+            display: inline-block;
+            background: #22c55e;
+            color: #052e16;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>👋 Привет, это учебное приложение</h1>
+        <p>Развёрнуто без Docker, напрямую на сервере.</p>
+        <span class="badge">Работает</span>
+        <div class="meta">
+            Хост: {{ hostname }}<br>
+            Время сервера: {{ now }}
+        </div>
+    </div>
+</body>
+</html>
